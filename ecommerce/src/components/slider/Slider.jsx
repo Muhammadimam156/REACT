@@ -1,8 +1,8 @@
 import React from 'react'
-import headphone from '../../assets/hero pic/headphone.jpg';
-import headphone2 from '../../assets/hero pic/headphone2.png';
-import headphone3 from '../../assets/hero pic/headphone3.png';
-import headphone4 from '../../assets/hero pic/headphone4.png';
+import headphone from '../../assets/hero pic/headphone.png'
+import headphone2 from '../../assets/hero pic/headphone2.png'
+import headphone3 from '../../assets/hero pic/headphone3.png'
+import headphone4 from '../../assets/hero pic/headphone4.png'
 
 const Slider = () => {
     const slides = [
